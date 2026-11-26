@@ -1,0 +1,20 @@
+{
+    "name": "guitar-chord",
+    "version": "1.1.2",
+    "description": "Guitar chord extension for micro:bit V2. Adds 0-100 volume block with fine low-volume control; retains v1.1.1 modes, timbres and joystick behavior.",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "multitone.cpp"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
